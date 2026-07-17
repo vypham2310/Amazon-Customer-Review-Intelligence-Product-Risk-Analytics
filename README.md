@@ -1,11 +1,3 @@
-from pathlib import Path
-
-readme = """# Amazon Customer Review Intelligence & Product Risk Analytics
-
-An end-to-end Natural Language Processing (NLP) analytics project that converts large volumes of Amazon product reviews into actionable customer, product-quality, and operational insights.
-
-The solution analyses review sentiment, identifies recurring complaint themes, detects high-risk reviews, and prepares structured outputs for business reporting and decision-making.
-
 ## Project overview
 
 Online retailers receive thousands of unstructured customer reviews, making manual monitoring slow, inconsistent, and reactive. Important warning signs—such as product defects, charging failures, poor usability, misleading descriptions, and delivery issues—can remain hidden until they affect customer trust and brand reputation.
