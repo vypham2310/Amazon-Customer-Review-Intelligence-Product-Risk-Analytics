@@ -1,6 +1,6 @@
 ## Project overview
 
-Online retailers receive thousands of unstructured customer reviews, making manual monitoring slow, inconsistent, and reactive. Important warning signs—such as product defects, charging failures, poor usability, misleading descriptions, and delivery issues—can remain hidden until they affect customer trust and brand reputation.
+Online retailers receive thousands of unstructured customer reviews, making manual monitoring slow, inconsistent, and reactive. Important warning signs-such as product defects, charging failures, poor usability, misleading descriptions, and delivery issues-can remain hidden until they affect customer trust and brand reputation.
 
 This project develops a customer review intelligence pipeline that:
 
